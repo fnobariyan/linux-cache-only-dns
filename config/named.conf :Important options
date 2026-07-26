@@ -1,0 +1,5 @@
+/etc/named.conf
+
+- recursion yes;
+- allow-query { any; };
+- dnssec-validation no;
