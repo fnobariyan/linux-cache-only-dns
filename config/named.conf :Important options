@@ -6,7 +6,9 @@ dnf install bind
 ##for this case
 systemctl stop firewalld
 systemctl disable firewalld
-
+vim /etc/selinux/config
+SELINUX=disabled
+setenforce 0
 systemctl restart named
 systemctl status named
 named-checkconf
