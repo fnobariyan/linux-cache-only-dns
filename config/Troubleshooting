@@ -1,0 +1,14 @@
+Problems encountered:
+
+- SERVFAIL
+- Resolver Priming
+- Root Hint Validation
+- DNSSEC timeout
+
+Solutions:
+
+- Verified named.conf
+- Verified Root Hint file
+- Checked recursion
+- Tested connectivity
+- Verified service status
