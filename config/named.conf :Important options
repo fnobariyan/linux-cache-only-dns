@@ -1,5 +1,12 @@
+dnf install bind
 /etc/named.conf
-
 - recursion yes;
 - allow-query { any; };
 - dnssec-validation no;
+##for this case
+systemctl stop firewalld
+systemctl disable firewalld
+
+systemctl restart named
+systemctl status named
+named-checkconf
