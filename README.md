@@ -20,6 +20,13 @@ This project demonstrates how to configure a Cache-Only DNS Server using BIND9 o
 | Cache DNS | 192.168.56.103 |
 | Internet | NAT (10.0.2.15) |
 
-## Configuration
+## Skills
 
-Main configuration file:
+- Linux
+- BIND9
+- DNS
+- Recursive DNS
+- Cache Only DNS
+- DNS Troubleshooting
+- VirtualBox
+- Networking
