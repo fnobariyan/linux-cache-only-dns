@@ -1,0 +1,16 @@
+# nslookup
+nslookup google.com 192.168.56.103
+Result:
+Non-authoritative answer
+
+# dig
+dig @192.168.56.103 google.com
+Status:
+NOERROR
+
+# Cache Test
+First Query:
+Query time: 192 ms
+Second Query:
+Query time: 1 ms
+This demonstrates that the DNS server cached the response.
